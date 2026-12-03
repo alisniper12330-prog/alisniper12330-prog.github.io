@@ -2,7 +2,7 @@
    الثلث الأخير — THE LAST THIRD
    Service Worker: تخزين مؤقت، عمل دون اتصال، إشعارات
    ============================================================ */
-const VERSION = 'lt3-v1';
+const VERSION = 'lt3-v2';
 const PRECACHE = [
   './',
   './index.html',
