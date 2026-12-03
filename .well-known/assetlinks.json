@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.alisniper12330_prog.twa",
+      "sha256_cert_fingerprints": [
+        "B0:03:E6:DB:E2:FD:BF:64:59:0D:7D:93:0F:F5:83:42:61:81:CF:2D:7C:AC:4B:66:0D:A3:F1:4C:FA:12:86:9B"
+      ]
+    }
+  }
+]
