@@ -209,6 +209,7 @@ body.zoomed .hadith-band{margin-top:6px}
 <div id="boot">
   <div class="boot-ring"></div>
   <p id="boot-msg">جارٍ تحديد موقعك…</p>
+  <button id="btn-skip-gps" style="margin-top: 20px; padding: 10px 20px; background: rgba(255,255,255,0.1); border: 1px solid #22d3ee; color: #fff; border-radius: 12px; font-family: inherit; font-size: 14px; cursor: pointer; z-index: 100;">تخطي، إدخال المدينة يدوياً</button>
 </div>
 
 <div class="wrap">
@@ -1242,6 +1243,10 @@ async function ipFallback(reason){
   setStatus('تعذر تحديد الموقع تلقائياً — اختر مدينتك من القائمة (تعمل دون إنترنت)','err');
   openSheet();
 }
+$('btn-skip-gps').addEventListener('click', () => {
+  hideBoot();
+  openSheet();
+});
 $('btn-gps').addEventListener('click',()=>{
   closeSheet();
   $('boot-msg').textContent='جارٍ تحديد موقعك…';
@@ -1500,4 +1505,4 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
 boot();
 </script>
 </body>
-                                                                                        </html> 
+</html>
