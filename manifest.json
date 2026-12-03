@@ -4,6 +4,7 @@
   "description": "ساعة الليل من المغرب إلى الفجر، مع تنبيه الثلث الأخير وأحاديث قيام الليل",
   "lang": "ar",
   "dir": "rtl",
+  "id": "/",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
