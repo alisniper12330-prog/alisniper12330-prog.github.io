@@ -1,0 +1,21 @@
+{
+  "name": "الثلث الأخير — THE LAST THIRD",
+  "short_name": "الثلث الأخير",
+  "description": "ساعة الليل من المغرب إلى الفجر، مع تنبيه الثلث الأخير وأحاديث قيام الليل",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#02040d",
+  "theme_color": "#030614",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
